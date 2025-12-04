@@ -1,4 +1,3 @@
-# Ultimate Map System
 A light weight GPU-powered mini-map/world map system.<br>
 Official Documentation for more in-depth details--> (https://www.fab.com/listings/0db9a37f-5c36-46ac-92af-5fc514e0a88d)
 
