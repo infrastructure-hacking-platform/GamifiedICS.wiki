@@ -1,6 +1,7 @@
 A handy UI plugin that implements most of the essential menu systems in-game.
 
 **Tutorials & Additional in-depth info**--> (https://www.fab.com/listings/a91f6e67-5c2d-46ef-926d-00a35525579c)<br>
+
 **Official Documentation**--> Located within the Content Browser with the following folder path:<br>
 "Engine/Plugins/Ui_Navigation_Content/Docs/UiNavDocs (Widget Blueprint)"
 
