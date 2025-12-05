@@ -21,7 +21,7 @@ Access the "City_Map" level asset found in "_GameMaps" & go to the "World Settin
 <img width="585" height="416" alt="511721098-887a15e2-8e76-4de6-b34d-7aa3daa8c165" src="https://github.com/user-attachments/assets/d1f3b236-8ab4-4971-8777-1b287f862a25" /><br>
 Scroll down until you find the "Game Mode" drop-down. Look for the HUD class "bphud" (with the folder-eye-glass icon) & it should take you to where the asset is in the Content Browser. Enter the blueprint.
 
-Navigate to "Class Defaults" at the top & ensure that the the items under the "Warwolf Mission System" drop-down contains these exact things.
+Navigate to "Class Defaults" at the top & ensure that the the items under the "Warwolf Mission System" drop-down contains these exact things.<br>
 <img width="594" height="389" alt="511721266-a2121f71-e3ac-44a7-914c-8ff802fc5847" src="https://github.com/user-attachments/assets/162e15ae-b039-47bb-97a6-a25b8a2b9253" /><br>
 
 ## Setup (For Official Documentation Tutorial)
