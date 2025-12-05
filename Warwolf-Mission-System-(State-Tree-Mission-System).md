@@ -136,8 +136,7 @@ For non-trigger box assets, to send a mission event to the mission system just a
 * If your going to copy/paste the above function from an asset that contains it, use the one that casts to "BP_GamifiedICS_PS" as this is the one that holds the boolean values needed for mission progression.
 
 **Inside "DA_GamifiedICS"**<br>
-<img width="1279" height="316" alt="511716509-f5949aa8-3e9b-4ba8-b44e-a0f70ee62790" src="https://github.com/user-attachments/assets/32baea92-06e4-457b-b24c-bebb8279a4ac" />
-
+<img width="1279" height="316" alt="511716509-f5949aa8-3e9b-4ba8-b44e-a0f70ee62790" src="https://github.com/user-attachments/assets/32baea92-06e4-457b-b24c-bebb8279a4ac" /><br>
 As a side-note, here is the Data Asset for the GamifiedICS missions. It contains the name of the mission (which appears on toasts), a mission description (for developers eyes only; Isn't used anywhere), the mission tag (to allow the mission system to find it), the linked MST asset, and a drop-down which determines what kind of data asset it is.
 
 
