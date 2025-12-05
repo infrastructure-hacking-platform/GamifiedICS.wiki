@@ -16,6 +16,7 @@ Official Documentation for more in-depth details--> (https://www.fab.com/listing
 - Within the official documentation, it is noted that _**tags**_ are mandatory for objects needed to be captured by a specific scene capture camera
 - These tags are arbitrary written and can be applied onto practically any object in the environment (Not to be confused with "Gameplay Tags" for the Mission System).
 - Objects sharing the same tag as a scene capture camera can be seen by said camera, and be used to update the mini-map/big map accordingly.
+- Markers can be used to show certain objects on the minimap (Asset's demo level showcases this quite well)
 
 To find where to apply tags, navigate within a selected object’s “Details” section, go to the “Actor” tab, then under the “Advance” drop-down menu, find the “Tags” drop-down.<br>
 <img width="499" height="742" alt="image" src="https://github.com/user-attachments/assets/42520744-d420-4cf4-8e6c-5c966217b9af" />
