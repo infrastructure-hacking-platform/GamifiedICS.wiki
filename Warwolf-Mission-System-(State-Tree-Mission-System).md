@@ -5,6 +5,10 @@ An advanced mission system based on state trees with various customization.<br>
 
 **Official documentation can be found on the FAB page or here** --> (https://drive.google.com/file/d/15mNJySRAT_XJ88POisBHDrQ9tIPT3rd5/view)
 
+## Asset Locations
+**Content Browser**<br>
+<img width="213" height="398" alt="image" src="https://github.com/user-attachments/assets/06c9d947-2bd0-4c3d-8da5-9e425f4f066b" />
+
 ## Prerequisites
 When inside the unreal editor, ensure that the “State Tree”, “Gameplay State Tree”, and "Warwolf Mission System" plugins are enabled in the project's plugins setting, as they are required for this plugin to work (As shown below).<br>
 <img width="557" height="366" alt="511705648-fb93ebb4-e731-485c-a0f0-787405606f9b" src="https://github.com/user-attachments/assets/802e6497-e0ee-40f2-a502-5a951818d364" />
@@ -22,10 +26,6 @@ Scroll down until you find the "Game Mode" drop-down. Look for the HUD class "bp
 
 Navigate to "Class Defaults" at the top & ensure that the the items under the "Warwolf Mission System" drop-down contains these exact things.<br>
 <img width="594" height="389" alt="511721266-a2121f71-e3ac-44a7-914c-8ff802fc5847" src="https://github.com/user-attachments/assets/162e15ae-b039-47bb-97a6-a25b8a2b9253" /><br>
-
-## Asset Locations
-**Content Browser**<br>
-<img width="213" height="398" alt="image" src="https://github.com/user-attachments/assets/06c9d947-2bd0-4c3d-8da5-9e425f4f066b" />
 
 **Warwolf Mission Example Content**<br>
 Found here--> (../Engine/Plugins/WarwolfMissionSystem/ExampleContent)
