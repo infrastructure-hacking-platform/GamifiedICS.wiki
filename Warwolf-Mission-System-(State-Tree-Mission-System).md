@@ -27,7 +27,7 @@ Scroll down until you find the "Game Mode" drop-down. Look for the HUD class "bp
 Navigate to "Class Defaults" at the top & ensure that the the items under the "Warwolf Mission System" drop-down contains these exact things.<br>
 <img width="594" height="389" alt="511721266-a2121f71-e3ac-44a7-914c-8ff802fc5847" src="https://github.com/user-attachments/assets/162e15ae-b039-47bb-97a6-a25b8a2b9253" /><br>
 
-**Warwolf Mission Example Content**<br>
+### Warwolf Mission Example Content
 Found here--> (../Engine/Plugins/WarwolfMissionSystem/ExampleContent)
 
 ## Setup (For Official Documentation Tutorial)
