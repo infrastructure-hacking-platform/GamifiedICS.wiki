@@ -9,7 +9,7 @@ An advanced mission system based on state trees with various customization.<br>
 **Content Browser**<br>
 <img width="213" height="398" alt="image" src="https://github.com/user-attachments/assets/06c9d947-2bd0-4c3d-8da5-9e425f4f066b" />
 
-## Prerequisites
+## Setup
 When inside the unreal editor, ensure that the “State Tree”, “Gameplay State Tree”, and "Warwolf Mission System" plugins are enabled in the project's plugins setting, as they are required for this plugin to work (As shown below).<br>
 <img width="557" height="366" alt="511705648-fb93ebb4-e731-485c-a0f0-787405606f9b" src="https://github.com/user-attachments/assets/802e6497-e0ee-40f2-a502-5a951818d364" />
 <img width="1253" height="517" alt="511705752-8bc78158-208b-4810-bf66-b07a802a522d" src="https://github.com/user-attachments/assets/29129458-a756-4dea-b686-bf91af856c51" />
