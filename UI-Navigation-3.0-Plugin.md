@@ -12,6 +12,17 @@ A handy UI plugin that implements most of the essential menu systems in-game.
 **Widget Blueprints**<br>
 <img width="554" height="156" alt="image" src="https://github.com/user-attachments/assets/2fb64708-c8e5-4896-b24d-b783b15c40a9" />
 
+## Setup
+Assuming the plugin has been added to the game engine, within the Unreal Editor, navigate to "Edit", then select "Plugins"<br>
+<img width="631" height="412" alt="image" src="https://github.com/user-attachments/assets/f74da619-31d5-4952-86a5-ff8a324c18a1" />
+
+Search for "UI Navigation" & enable it.<br>
+<img width="1253" height="324" alt="image" src="https://github.com/user-attachments/assets/2c85a9ee-ffc9-432e-81c2-5697a00832f5" />
+
+Restart the editor for plugin content to be added.<br>
+<img width="895" height="66" alt="image" src="https://github.com/user-attachments/assets/9bf8d08d-d71a-4ab1-aa6f-6deccb5f592e" />
+
+
 ## UINav Widgets
 ### Credits
 <img width="864" height="486" alt="image" src="https://github.com/user-attachments/assets/2ee97397-f856-4234-be8c-052c9ec0d3d7" />
