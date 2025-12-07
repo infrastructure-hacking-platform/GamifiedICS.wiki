@@ -29,3 +29,18 @@ After the installation, scroll back up to the specified Unreal Engine version & 
 
 The plugins should show up in this interface, verifying that the plugin has been successfully added to the specific game engine.<br>
 <img width="602" height="565" alt="image" src="https://github.com/user-attachments/assets/f83813e0-93e7-4e7c-b8fb-3800295ab202" />
+
+## Can't find the Plugins Folder?
+The "plugins" folder is hidden by default in the Unreal Editor, so this section will show how to enable it.
+
+At the top, click the cube icon, select "Content Browser", then choose the first option as shown below<br>
+<img width="407" height="436" alt="image" src="https://github.com/user-attachments/assets/342bf2af-d560-4d21-b2c7-b3f798e25690" />
+
+Within the Content Browser, navigate to the Settings icon at the right<br>
+<img width="1329" height="72" alt="image" src="https://github.com/user-attachments/assets/0374d3ae-d7e0-4391-a90b-bfa9b40c73ee" />
+
+Look under the "Content" section and enable "Show Engine Content" & "Show Plugin Content" checkboxes.<br>
+<img width="214" height="150" alt="image" src="https://github.com/user-attachments/assets/118567ff-51fc-41c8-b81a-40282208229d" />
+
+The folders should then appear in the folder hiearchy.<br>
+<img width="238" height="431" alt="image" src="https://github.com/user-attachments/assets/c5fa2475-c9b8-4b2e-840f-695946f95b37" />
