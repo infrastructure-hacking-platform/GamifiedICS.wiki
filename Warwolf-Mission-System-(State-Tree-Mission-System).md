@@ -9,7 +9,7 @@ An advanced mission system based on state trees with various customization.<br>
 **Content Browser**<br>
 <img width="213" height="398" alt="image" src="https://github.com/user-attachments/assets/06c9d947-2bd0-4c3d-8da5-9e425f4f066b" />
 
-## Setup
+## Prerequisites
 When inside the unreal editor, ensure that the “State Tree”, “Gameplay State Tree”, and "Warwolf Mission System" plugins are enabled in the project's plugins setting, as they are required for this plugin to work (As shown below).<br>
 <img width="557" height="366" alt="511705648-fb93ebb4-e731-485c-a0f0-787405606f9b" src="https://github.com/user-attachments/assets/802e6497-e0ee-40f2-a502-5a951818d364" />
 <img width="1253" height="517" alt="511705752-8bc78158-208b-4810-bf66-b07a802a522d" src="https://github.com/user-attachments/assets/29129458-a756-4dea-b686-bf91af856c51" />
@@ -17,7 +17,7 @@ When inside the unreal editor, ensure that the “State Tree”, “Gameplay Sta
 Go ahead and restart the editor:<br>
 <img width="896" height="71" alt="511712637-14ce0eab-b0c8-4723-9622-90ad98d9c3c5" src="https://github.com/user-attachments/assets/481d6b41-f232-43e9-87ca-1249eac9b9f7" />
 
-### Debugging
+## Debugging
 There's a weird thing that happens where the text in some HUD elements doesn't display properly for anyone that just recently copied the repository onto their machine, so the following steps are to hopefully fix that:
 
 Access the "City_Map" level asset found in "_GameMaps" & go to the "World Settings" in the right-hand side.<br>
