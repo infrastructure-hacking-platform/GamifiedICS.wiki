@@ -60,5 +60,5 @@ When opening the game for the first time, the player should be greeted with this
 
 However, new copies of the GamifiedICS repository would have the default "UINavigation 3.0" plugin's main menu example loaded up instead in the Unreal Editor. This is most likely due to the plugins default behavior of having all of its assets pre-configured before importation.
 
-To fix this, first have the Unreal Engine project loaded up and once inside the Unreal Editor, simply navigate within the "Content Browser", under the "Content" folder to the following folder path --> "Engine/Plugins/UI Navigation Content/UINavPC" and look for this particular function:<br>
+Here's a temporary fix, first have the Unreal Engine project loaded up and once inside the Unreal Editor, simply navigate within the "Content Browser", under the "Content" folder to the following folder path --> "Engine/Plugins/UI Navigation Content/UINavPC" and look for this particular function:<br>
 <img width="999" height="264" alt="508755883-9d583d6e-fd44-4f6d-a6a9-97f500fbbc01" src="https://github.com/user-attachments/assets/850a642b-dcbb-49e2-b845-2bf87e4cb270" />
