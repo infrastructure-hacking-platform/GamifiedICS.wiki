@@ -10,6 +10,8 @@ Std = Standard License (Asset can be used for non/commercial purposes)<br>
 
 *Documentation Format* → {Asset Name} [Creator Name] [License Type] {Asset Link}
 
+**Note:** Some links may break overtime
+
 ## Assets
 ### Architecture/Environment
 * Buildings [Elbolillo] [CC] https://www.fab.com/listings/25f46dae-1467-4d2e-bba3-b9fb0f58efc8
