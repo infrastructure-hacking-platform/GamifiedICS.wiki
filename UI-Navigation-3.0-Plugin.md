@@ -22,6 +22,11 @@ A handy UI plugin that implements most of the essential menu systems in-game.
 ### Pause Menu
 <img width="864" height="487" alt="image" src="https://github.com/user-attachments/assets/c519c482-4660-4fd8-8d3c-4efbf362a5a9" />
 
+### Options Menu
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0af8b309-82c6-4b2a-9751-81d7399a7aae" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b65c9fc8-cd1f-429e-afb3-98b2dafee167" />
+
+
 ### Controls
 <img width="865" height="486" alt="image" src="https://github.com/user-attachments/assets/9ffcefba-e2f9-4490-98e0-1c6d00258762" />
 
@@ -38,8 +43,11 @@ You can also choose to hide it in the editor afterwards by going to the hierarch
 <img width="294" height="474" alt="image" src="https://github.com/user-attachments/assets/69b9bd77-b2c2-4061-bcd5-bf7e36efd7dc" />
 
 ## Options Menu Order
-_**Disclaimer:**_ The images shown below are from the branch when the options menu were modified, but the plugin content gets reset per individual machine running the plugin.<br>
-(The options menu works in the current version of Gamified ICS, but the changes are no longer available to see)<br>
+_**Disclaimer:**_ The images shown below are from the branch when the options menu were modified, but the content got reset due to how plugins work in Unreal Engine.<br>
+
+***Note:** This can hypothetically be permanently fixed if a custom options menu is desired, by copying the "UINavOptionsMenu" widget blueprint, and have it be placed within the "UINav" folder where the rest of the custom UI widgets are stored.<br>
+
+(The options menu has since reverted to the default one in the plugin, but the logic still applies)<br>
 
 Within the “UINavOptionsMenu” widget blueprint, there is an index order for the option menus.<br>
 <img width="531" height="251" alt="image" src="https://github.com/user-attachments/assets/318bf02b-040a-468d-ab1e-0081657c8fb1" />
