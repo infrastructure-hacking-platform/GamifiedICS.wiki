@@ -1,6 +1,6 @@
 This page houses various assets found for Gamified ICS. 
 
-*Note: Some assets are not currently used in the project.
+**Note:** Some assets are not currently used in the project.
 
 ## Key
 {Text} = Text without brackets<br>
