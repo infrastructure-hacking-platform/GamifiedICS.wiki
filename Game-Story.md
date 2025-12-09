@@ -13,6 +13,6 @@ The story takes place in a city named Terminal Heights, a technologically advanc
 ***I.C.S Executive "Mega Byte":** Appears in the "EV Charger" mission; A higher up in I.C.S that has blackmailed countless people into doing his bidding.<br>
 
 ## Mission Details
-**EV Charger** https://github.com/infrastructure-hacking-platform/GamifiedICS/issues/65<br>
-**Monorail** https://github.com/infrastructure-hacking-platform/GamifiedICS/issues/78<br>
-**Nuclear Power Plant** https://github.com/infrastructure-hacking-platform/GamifiedICS/issues/79
+***EV Charger** https://github.com/infrastructure-hacking-platform/GamifiedICS/issues/65<br>
+***Monorail** https://github.com/infrastructure-hacking-platform/GamifiedICS/issues/78<br>
+***Nuclear Power Plant** https://github.com/infrastructure-hacking-platform/GamifiedICS/issues/79
