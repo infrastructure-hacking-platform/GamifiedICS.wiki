@@ -65,7 +65,7 @@ Navigate to “GameplayTags”<br>
 <img width="255" height="345" alt="511714310-60218935-6712-4b77-a9bb-ed2d48304a80" src="https://github.com/user-attachments/assets/882e9a3d-0231-4c2c-8926-55325febb566" />
 
 
-Within the settings, navigate to “Manage Gameplay Tags…” as shown above.<br>
+Within the settings, navigate to “Manage Gameplay Tags…” as shown below.<br>
 <img width="624" height="447" alt="511714427-5cf231ef-f10c-4781-8c9d-d036bb3da770" src="https://github.com/user-attachments/assets/ed73316f-d05d-4be9-bfe8-6767a905cb84" />
 
 Here are where the mission tags are located.<br>
@@ -75,8 +75,8 @@ Inside are the game tags used for the example mission (provided by the plugin) &
 <img width="805" height="403" alt="511714731-1c153373-b4ec-4d1a-a40c-e9425ceb6c94" src="https://github.com/user-attachments/assets/3c5d83b1-3798-4eb6-b0c9-f0c99e2b4f77" />
 
 If you click the green “+” sign at the top left...<br>
-Here you can add your tags into a source .ini file (GamifiedICS uses the default one shown above).<br>
-Note that these are case sensitive & must be typed the way that is shown in the above image.<br>
+Here you can add your tags into a source .ini file (GamifiedICS uses the default one shown below).<br>
+Note that these are case sensitive & must be typed the way that is shown in the below image.<br>
 <img width="802" height="142" alt="511715058-92fa2818-a75a-4b56-b220-49d6aa4cde4c" src="https://github.com/user-attachments/assets/666f13e0-a79b-47a7-b455-3fb3d87cd175" />
 
 To delete a tag, simply right-click one you don't want and select "Delete Tag."<br>
@@ -92,7 +92,6 @@ The "_GameMissions" folder are where the MSTs are located. The yellow one is the
 **Inside "MST_GamifiedICS"**<br>
 <img width="982" height="772" alt="511716785-87ab26db-3cbe-4d8a-b19e-47449a319232" src="https://github.com/user-attachments/assets/b9f8b4b0-d1ca-43c9-99d5-e7e2e62b0148" /><br>
 This is the mission state tree, with each color coded rectangle being a "state" that contains some properties for the system to perform.
-Image
 
 The "Asset Details" are on the left-hand side, which the corresponding Data Asset may be applied to and any other parameters or variables can be set up globally for the entire state tree.<br>
 <img width="435" height="544" alt="511717712-0b139a22-bd92-4a44-bada-32cf685e8bae" src="https://github.com/user-attachments/assets/7804dc04-1172-4953-9518-8d88b5c79d7f" />
@@ -120,7 +119,7 @@ Here you can see the specific assets the MST is referencing when searching for t
 <img width="590" height="266" alt="511719624-2ddf6d7a-239f-4532-90a9-33bb21861445" src="https://github.com/user-attachments/assets/3ec7b6d2-6d71-4ca8-980b-71b34fea5de9" /><br>
 For every asset you want to be seen by the mission system, they require a "Tag Component" or "WarwolfMissionTag" (either works) to be applied to the asset's components. They can be applied using the "+ Add" button shown in the image & searching for it. Also, under the "Warwolf Mission System" drop-down, put in the desired tag that the mission system is looking for so it can actually see it.
 
-If you want to send an event tag to the mission system (say for trigger box events), navigate to the asset's "Details" panel and place the needed tag as shown above. The origin text is more so developers know what asset is sending the message.<br>
+If you want to send an event tag to the mission system (say for trigger box events), navigate to the asset's "Details" panel and place the needed tag as shown below. The origin text is more so developers know what asset is sending the message.<br>
 <img width="591" height="479" alt="511720245-9f3017af-cfac-4ca1-810f-edc3357105d5" src="https://github.com/user-attachments/assets/c342e2a5-f20c-4aa8-b19e-367857151998" />
 
 ***Disclaimer:** This is only available on the provided blueprint trigger boxes used on the refuel station & success triggers, so just copy/paste & rename the assets in the "Blueprints" folder under "_GameMissions" if more specialized variants are required with different logic.
