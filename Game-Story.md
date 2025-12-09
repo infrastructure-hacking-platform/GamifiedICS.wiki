@@ -8,11 +8,9 @@ With the goal to unravel the corruption lying beneath, anonymous vigilante group
 The story takes place in a city named Terminal Heights, a technologically advanced city holding many of I.C.S's products & one of their key energy infrastructures. The city resides in an area with high mountains and roads branching out from within.
 
 ## Character Bios
-**Main Character (Player):** Goes by "Agent P"; A quiet individual whose only motivation is to put an end to the corruption of I.C.S.
-
-**Handler:** Goes by "Agent H"; A seasoned member from Black Box; Was assigned to oversee the operation at Terminal Heights.
-
-**I.C.S Executive "Mega Byte":** Appears in the "EV Charger" mission; A higher up in I.C.S that has blackmailed countless people into doing his bidding.
+**Main Character (Player):** Goes by "Agent P"; A quiet individual whose only motivation is to put an end to the corruption of I.C.S.<br>
+**Handler:** Goes by "Agent H"; A seasoned member from Black Box; Was assigned to oversee the operation at Terminal Heights.<br>
+**I.C.S Executive "Mega Byte":** Appears in the "EV Charger" mission; A higher up in I.C.S that has blackmailed countless people into doing his bidding.<br>
 
 ## Mission Details
 **EV Charger** https://github.com/infrastructure-hacking-platform/GamifiedICS/issues/65<br>
