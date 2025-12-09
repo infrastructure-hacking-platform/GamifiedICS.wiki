@@ -3,7 +3,7 @@ An advanced mission system based on state trees with various customization.<br>
 **GamifiedICS's mission system utilizes Warwolf's "State Tree Mission System" from the FAB store:**<br>
 (https://www.fab.com/listings/54c2af5c-823f-4cc8-956a-1bab14c86855)
 
-**Official documentation can be found on the FAB page or here** --> (https://drive.google.com/file/d/15mNJySRAT_XJ88POisBHDrQ9tIPT3rd5/view)
+**Official documentation can be found on the FAB page & here** --> (https://drive.google.com/file/d/15mNJySRAT_XJ88POisBHDrQ9tIPT3rd5/view)
 
 ## Asset Locations
 **Content Browser**<br>
