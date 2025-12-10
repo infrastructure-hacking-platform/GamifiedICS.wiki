@@ -13,7 +13,7 @@ A light weight GPU-powered mini-map/world map system.<br>
 ## How it Works
 - The system utilizes multiple “SceneCapture2D” assets to capture real time data of environment objects (map assets)
 - Within the official documentation, it is noted that _**tags**_ are mandatory for objects needed to be captured by a specific scene capture camera
-- These tags are arbitrary written and can be applied onto practically any object in the environment (Not to be confused with "Gameplay Tags" for the Mission System)
+- These tags are arbitrary written and can be applied onto practically any object in the environment (Not to be confused with "Gameplay Tags" for the Warwolf Mission System)
 - Objects sharing the same tag as a scene capture camera can be seen by said camera, and be used to update the mini-map/big map accordingly
 - Markers can be used to show certain objects on the minimap / big map (Asset's demo level showcases this & is mentioned in the official doc)
 
