@@ -1,8 +1,6 @@
 A light weight GPU-powered mini-map/world map system.<br>
 **Official Documentation for more in-depth details**--> (https://www.fab.com/listings/0db9a37f-5c36-46ac-92af-5fc514e0a88d)
 
-(The following information assumes you are already inside an Unreal Engine game project that contains this asset)
-
 ## Asset Locations (Within GamifiedICS)
 **Outliner**<br>
 <img width="577" height="125" alt="image" src="https://github.com/user-attachments/assets/6a874484-4ba4-4c83-9ece-5fde8a5c53e5" />
